@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] — 2026-12-31
+
+### Fixed
+
+- Links in the footer are underlined, so they can be told from the text without seeing color (WCAG 1.4.1).
+- The logo link is announced with the words that it shows (WCAG 2.5.3).
+- The dark mode switch has a label with words in it, and is announced as a switch (WCAG 4.1.2).
+- On a phone the menu wraps onto several lines. It was one line that had to be scrolled sideways (WCAG 1.4.10).
+- Text stands on plain colors in place of a gradient and a dot pattern, so that its contrast can be measured (WCAG 1.4.3).
+
+### Added
+
+- `sitemap.xml` and `robots.txt`.
+
 ## [2.0.0] — 2026-06-06
 
 A full rebuild of the QR Code Generator as an Astro static site.

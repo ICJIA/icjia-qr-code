@@ -112,13 +112,8 @@ body {
   font-size: var(--fs-400);
   line-height: var(--lh);
   color: var(--text);
-  background:
-    radial-gradient(
-      1100px 560px at 50% -8%,
-      color-mix(in srgb, var(--accent) 9%, transparent),
-      transparent 68%
-    ),
-    var(--bg);
+  /* One plain color, so that the contrast of the text on it can be measured. */
+  background: var(--bg);
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -828,7 +823,7 @@ button.loading {
 }
 .site-nav a[aria-current="page"] {
   color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
 }
 
 /* ===== Footer ===== */
@@ -838,6 +833,10 @@ button.loading {
   padding-block: var(--space-6);
   color: var(--text-muted);
   font-size: var(--fs-300);
+}
+.site-footer a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .site-footer__inner {
   display: grid;
@@ -914,14 +913,6 @@ button.loading {
   .site-nav {
     order: 3;
     flex-basis: 100%;
-  }
-  .site-nav ul {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    justify-content: flex-start;
-  }
-  .site-nav a {
-    white-space: nowrap;
   }
 }
 
@@ -1071,15 +1062,6 @@ button.loading {
 }
 .ec--active .ec__fill {
   background: var(--accent);
-}
-
-/* Stats band — subtle dot-grid texture */
-.info--band {
-  background-image: radial-gradient(
-    color-mix(in srgb, var(--accent) 16%, transparent) 1.2px,
-    transparent 1.3px
-  );
-  background-size: 22px 22px;
 }
 
 /* Anatomy diagram */
